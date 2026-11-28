@@ -18,10 +18,15 @@ My Claude Code setup as a plugin: core build rules, client onboarding, handoff d
 ```
 
 ## Client repos
-Every client repo gets `templates/home-services/.claude/settings.json`. Any Claude Code session opened on that repo (phone, web, PC) then offers to load this setup automatically. Run the `new-client` skill to do it for you.
+Cloud sessions (phone/web Code tab) can't load plugins. So every client repo gets its own copy of the rules at `.claude/core-rules.md`, linked from its CLAUDE.md with `@.claude/core-rules.md`. That works everywhere. The `.claude/settings.json` plugin entries still help on the PC.
+
+Start a client repo by copying `templates/home-services/` (or ask Claude to "set up a new client from my jack-claude-setup template").
 
 ## Updating
-Edit, bump `version` in `.claude-plugin/plugin.json`, push. Then run `/plugin marketplace update jack-setup` where it's installed.
+1. Edit `rules/core.md` here and push.
+2. Copy it into `templates/home-services/.claude/core-rules.md`.
+3. Copy it into each active client repo's `.claude/core-rules.md` (ask Claude to do this in one pass).
+4. On the PC, run `/plugin marketplace update jack-setup`.
 
 ## Credits
 `rules/core.md` merges my own rules with the Karpathy-inspired guidelines from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) (MIT).

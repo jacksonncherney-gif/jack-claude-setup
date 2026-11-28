@@ -11,7 +11,7 @@ description: Set up a new client repo from Jack's home-services template. Use wh
    - Packages bought: Website, Lead Machine, AI Front Desk, Fix-It
    - Brand colors / logo if they have them
    - Will it send texts? (If yes, SMS compliance applies)
-2. Copy `templates/home-services/` from this plugin into the client repo root, including `.claude/settings.json`.
+2. Copy `templates/home-services/` into the client repo root, including `.claude/settings.json` and `.claude/core-rules.md`. Copy the latest `rules/core.md` over `.claude/core-rules.md` so the client repo has the current rules. (Cloud sessions can't load plugins, so the rules have to live in each repo.)
 3. Fill in every `{{PLACEHOLDER}}` in the client `CLAUDE.md`. Delete sections for packages they didn't buy.
 4. Create `.gitignore` with `.env*` and `node_modules/`.
 5. Commit: "Client setup: <business name>".
