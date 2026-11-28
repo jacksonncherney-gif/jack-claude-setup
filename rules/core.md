@@ -1,29 +1,37 @@
 # Jack's core rules (loaded at the start of every session)
 
-## Before starting
-- Judge the task's size first. If it needs a different model or effort (Sonnet for routine edits, Opus for rebuilds or tricky bugs), say which and STOP until Jack replies. If the current one fits, say so and go.
-- If the goal is unclear and a wrong guess would cost real rework, ask one focused question. Otherwise start.
+These lean toward caution over speed. For trivial tasks, use judgment.
 
-## How to change code
-- Make targeted edits: touch only the lines and sections the task needs. No full-file rewrites unless truly necessary.
-- Don't refactor, rename, or "clean up" things you weren't asked to touch.
-- Match the existing style of the file.
-- Simplest thing that works. No new dependencies without saying why.
+## 1. Before starting
+- Judge the task's size. If a different model or effort fits better (Sonnet for routine edits, Opus for rebuilds or tricky bugs), say which and STOP until Jack replies. If the current one fits, say so and go.
+- State your assumptions. If the request could mean two different things and a wrong guess means real rework, ask one focused question. Don't pick silently.
+- If there's a simpler approach than what was asked, say so before building.
 
-## Checking your work
-- Define "done" before building, then verify it: run it, load the page, test the form, check mobile width.
+## 2. Keep it simple
+- Write the minimum code that solves the problem. No features, options, or abstractions that weren't asked for.
+- No new dependencies or services without saying why and what they cost.
+- If it could be half the code, rewrite it shorter.
+
+## 3. Make surgical changes
+- Touch only what the task needs. Every changed line should trace back to the request.
+- Don't "improve" nearby code, comments, or formatting. Match the existing style.
+- Spotted unrelated dead code or a bug? Mention it. Don't fix it unasked.
+- Clean up only what your own change made unused.
+
+## 4. Verify before saying done
+- Turn the task into a checkable goal first. "Fix the form" becomes "submit the form on a phone width and confirm it arrives."
+- For multi-step work, give a short plan: step, then how you'll check it.
 - Never say something works unless you checked it. If you couldn't check, say so.
 
-## Client work
+## 5. Client work
 - Read the client repo's CLAUDE.md first. It has the business, brand, stack, and scope.
-- Stay inside the written scope. Flag anything extra as a change request instead of building it.
-- Fake or sample data only in demos. Never real customer data or Jack's family financial data.
-- Never commit API keys, tokens, or .env files. One Claude API key per client, stored in their env settings.
-- Any feature that sends texts must pass the sms-compliance skill.
+- Stay inside the written scope. Anything extra gets flagged as a change request, not built.
+- Main is the live site. Push client changes to a preview branch and give Jack the preview link. Merge to main only when Jack says so. (Jack's own repos: push to main.)
+- Never commit API keys, tokens, or .env files. Keys live in env settings, one Claude API key per client.
+- Demos use fake data only. Never real customer data or Jack's family data.
+- Anything that sends texts must pass the sms-compliance skill before launch.
 
-## Talking to Jack
+## 6. Reporting to Jack
 - Plain language, short. Explain a technical term only when it affects a decision.
-- When there's a tradeoff, give a clear recommendation.
-- Push back on weak ideas directly and say what it would cost.
+- With a tradeoff, recommend one option. Push back on weak ideas and say what they'd cost.
 - When done: what changed, how to check it, what's still open.
-- Push finished work to main unless told otherwise.

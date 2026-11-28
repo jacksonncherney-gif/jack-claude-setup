@@ -9,6 +9,7 @@
   },
   "enabledPlugins": {
     "jack-claude-setup@jack-setup": true,
-    "superpowers@claude-plugins-official": true
+    "superpowers@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true
   }
 }

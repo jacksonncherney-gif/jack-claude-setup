@@ -14,6 +14,7 @@ My Claude Code setup as a plugin: core build rules, client onboarding, handoff d
 /plugin marketplace add jacksonncherney-gif/jack-claude-setup
 /plugin install jack-claude-setup@jack-setup
 /plugin install superpowers@claude-plugins-official
+/plugin install frontend-design@claude-plugins-official
 ```
 
 ## Client repos
@@ -22,5 +23,5 @@ Every client repo gets `templates/home-services/.claude/settings.json`. Any Clau
 ## Updating
 Edit, bump `version` in `.claude-plugin/plugin.json`, push. Then run `/plugin marketplace update jack-setup` where it's installed.
 
-## Optional
-- `frontend-design` from Anthropic's official plugins, for client site design.
+## Credits
+`rules/core.md` merges my own rules with the Karpathy-inspired guidelines from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) (MIT).
