@@ -1,7 +1,5 @@
 # {{BUSINESS_NAME}}
 
-@.claude/core-rules.md
-
 ## The business
 - Trade: {{TRADE}} (HVAC / plumbing / electrical)
 - Service area: {{SERVICE_AREA}}
