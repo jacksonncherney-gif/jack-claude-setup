@@ -7,6 +7,7 @@ My Claude Code setup as a plugin: core build rules, client onboarding, handoff d
 - `skills/new-client`: sets up a client repo from the template
 - `skills/client-handoff`: writes HANDOFF.md for the client + notes for me
 - `skills/sms-compliance`: A2P 10DLC checklist before anything sends texts
+- `skills/home-services-design`: design rules, process, and critique checklist for client sites
 - `templates/home-services/`: starter CLAUDE.md + `.claude/settings.json` for client repos
 
 ## Install on a computer (once)
