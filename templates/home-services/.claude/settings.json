@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "jack-setup": {
+      "source": {
+        "source": "github",
+        "repo": "jacksonncherney-gif/jack-claude-setup"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "jack-claude-setup@jack-setup": true,
+    "superpowers@claude-plugins-official": true
+  }
+}

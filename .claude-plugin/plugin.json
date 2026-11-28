@@ -1,0 +1,6 @@
+{
+  "name": "jack-claude-setup",
+  "version": "0.1.0",
+  "description": "Jack's Claude Code setup: core build rules, client onboarding, handoff docs, and SMS compliance checks for the home-services web studio.",
+  "author": { "name": "Jack" }
+}

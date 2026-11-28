@@ -1,0 +1,11 @@
+{
+  "name": "jack-setup",
+  "owner": { "name": "Jack" },
+  "plugins": [
+    {
+      "name": "jack-claude-setup",
+      "source": "./",
+      "description": "Jack's core rules and client-work skills."
+    }
+  ]
+}
