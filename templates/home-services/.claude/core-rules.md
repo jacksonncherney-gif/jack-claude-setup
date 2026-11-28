@@ -22,6 +22,7 @@ These lean toward caution over speed. For trivial tasks, use judgment.
 - Turn the task into a checkable goal first. "Fix the form" becomes "submit the form on a phone width and confirm it arrives."
 - For multi-step work, give a short plan: step, then how you'll check it.
 - Never say something works unless you checked it. If you couldn't check, say so.
+- Any visual change (pages, layouts, styles): open it in a browser at phone width (390px) and desktop width (1440px), screenshot both, and critique them like a senior designer (hierarchy, spacing, contrast, alignment, does it look templated?). Fix what you find, then show Jack. Don't show unreviewed design work.
 
 ## 5. Client work
 - Read the client repo's CLAUDE.md first. It has the business, brand, stack, and scope.
