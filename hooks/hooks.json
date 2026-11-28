@@ -5,7 +5,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/rules/core.md\""
+            "command": "M=\"$HOME/.claude/plugins/marketplaces/jack-setup\"; git -C \"$M\" pull -q --ff-only >/dev/null 2>&1; if [ -f \"$M/rules/core.md\" ]; then cat \"$M/rules/core.md\"; else cat \"${CLAUDE_PLUGIN_ROOT}/rules/core.md\"; fi",
+            "timeout": 20
           }
         ]
       }

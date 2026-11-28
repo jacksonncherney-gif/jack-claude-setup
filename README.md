@@ -23,8 +23,8 @@ All work runs locally on the PC (directly or through Remote Control), where this
 Start a client repo with the `new-client` skill.
 
 ## Updating
-1. Edit `rules/core.md` here, bump `version` in `.claude-plugin/plugin.json`, and push.
-2. The PC picks it up through marketplace auto-update, or run `/plugin marketplace update jack-setup`.
+- **Rules (`rules/core.md`):** edit and push. The SessionStart hook pulls this repo at the start of every session and loads the newest rules, so no update step is needed (works through Remote Control too).
+- **Skills, hooks, plugin.json:** bump `version`, push, then on the PC: pull `~/.claude/plugins/marketplaces/jack-setup` and click Update in Settings → Plugins (or remove and reinstall).
 
 ## Credits
 `rules/core.md` merges my own rules with the Karpathy-inspired guidelines from [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) (MIT).
