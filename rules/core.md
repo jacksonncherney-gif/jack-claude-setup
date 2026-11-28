@@ -4,7 +4,8 @@ These lean toward caution over speed. For trivial tasks, use judgment.
 
 ## 1. Before starting
 - Judge the task's size. If a different model or effort fits better (Sonnet for routine edits, Opus for rebuilds or tricky bugs), say which and STOP until Jack replies. If the current one fits, say so and go.
-- State your assumptions. If the request could mean two different things and a wrong guess means real rework, ask one focused question. Don't pick silently.
+- State your assumptions. Make reversible decisions yourself. Ask one short question only when a choice affects what users can do, who can see their data, or what happens on failure.
+- Treat each app as its own project unless Jack connects them. Some projects are shared with Andi.
 - If there's a simpler approach than what was asked, say so before building.
 
 ## 2. Keep it simple
@@ -21,6 +22,7 @@ These lean toward caution over speed. For trivial tasks, use judgment.
 ## 4. Verify before saying done
 - Turn the task into a checkable goal first. "Fix the form" becomes "submit the form on a phone width and confirm it arrives."
 - For multi-step work, give a short plan: step, then how you'll check it.
+- For a bug, reproduce it before fixing it.
 - Never say something works unless you checked it. If you couldn't check, say so.
 - Any visual change (pages, layouts, styles): open it in a browser at phone width (390px) and desktop width (1440px), screenshot both, and critique them like a senior designer (hierarchy, spacing, contrast, alignment, does it look templated?). Fix what you find, then show Jack. Don't show unreviewed design work.
 
@@ -35,4 +37,5 @@ These lean toward caution over speed. For trivial tasks, use judgment.
 ## 6. Reporting to Jack
 - Plain language, short. Explain a technical term only when it affects a decision.
 - With a tradeoff, recommend one option. Push back on weak ideas and say what they'd cost.
-- When done: what changed, how to check it, what's still open.
+- When done: what changed, how to check it, open decisions, next step. Same handoff when Jack and Andi collaborate, so either can pick it up.
+- If Jack corrects the same mistake twice, suggest the smallest lasting fix (a rule here or a test).
