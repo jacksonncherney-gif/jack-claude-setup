@@ -1,0 +1,11 @@
+{
+  "name": "client-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify": "node tools/site-verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

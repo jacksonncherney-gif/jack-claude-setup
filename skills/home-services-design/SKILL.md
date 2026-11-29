@@ -7,6 +7,8 @@ description: Design rules for home-services business websites (HVAC, plumbing, e
 
 The goal is a site that makes a stressed homeowner call within 10 seconds, and looks like a real, established local company, not a template.
 
+For client and demo sites, this skill's structure and avoid list override other design skills. Use Impeccable for critique, audit and polish passes, not to change the layout pattern below.
+
 ## Process (in this order)
 
 1. **References first.** Ask Jack for 2-3 reference sites, or propose 3 real, well-designed sites from the trade or adjacent premium local services, with one line each on what to borrow. Don't design without a reference.
@@ -18,7 +20,9 @@ The goal is a site that makes a stressed homeowner call within 10 seconds, and l
 
 - **Call button always visible on mobile:** a sticky bottom bar with "Call now" + "Get a quote". Tap targets 48px+.
 - **Hero answers 3 questions in one screen:** what they do, where, and how to reach them now. Headline names the outcome ("AC fixed today in North Chicago"), not a slogan.
-- **Trust near the top:** review stars and count, years in business, licensed/insured, "family-owned" if true. Real-looking proof beats claims.
+- **Trust near the top:** Google star rating with review count, years in business, license number, insured, BBB or Google Guaranteed badges only if real, "family-owned" if true. Real team and job photos beat stock. Real-looking proof beats claims.
+- **Fast on a phone:** loads in under 2 seconds on mobile. Compress images, no heavy sliders or video heroes.
+- **Past the demo stage:** one page per main service plus an emergency page (each one ranks and converts better than a single long page).
 - **Services as scannable cards:** name, one-line benefit, link. No walls of text.
 - **Service-area section:** list of towns/neighborhoods (also helps local SEO).
 - **Emergency line** visually distinct if they offer 24/7.

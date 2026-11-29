@@ -5,11 +5,31 @@
         "source": "github",
         "repo": "jacksonncherney-gif/jack-claude-setup"
       }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
     }
   },
   "enabledPlugins": {
     "jack-claude-setup@jack-setup": true,
-    "superpowers@claude-plugins-official": true,
-    "frontend-design@claude-plugins-official": true
+    "impeccable@impeccable": true
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/protect-main.mjs\" ask",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
   }
 }

@@ -11,8 +11,8 @@ description: Set up a new client repo from Jack's home-services template. Use wh
    - Packages bought: Website, Lead Machine, AI Front Desk, Fix-It
    - Brand colors / logo if they have them
    - Will it send texts? (If yes, SMS compliance applies)
-2. Copy `templates/home-services/` into the client repo root, including `.claude/settings.json`. Core rules come from this plugin, so don't copy them into the repo.
+2. Copy everything in `templates/home-services/` into the client repo root, including the hidden `.claude/` folder (settings + the push-to-main guard) and `.gitignore`. Core rules come from this plugin, so don't copy them into the repo.
 3. Fill in every `{{PLACEHOLDER}}` in the client `CLAUDE.md`. Delete sections for packages they didn't buy.
-4. Create `.gitignore` with `.env*` and `node_modules/`.
+4. Run `npm install` (sets up the site check).
 5. Commit: "Client setup: <business name>".
 6. Report back: what was filled in, what's still a placeholder, and the first build step.
